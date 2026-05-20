@@ -586,6 +586,3 @@ Edit the `path` variable at the top of `runner.py` to point to your Ada source d
 
 ---
 
-## Repository
-
-**GitHub:** https://github.com/Banarji03/ada-analysis-tool
